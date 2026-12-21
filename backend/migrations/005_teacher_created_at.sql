@@ -1,0 +1,5 @@
+ALTER TABLE teachers
+    ADD COLUMN created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP;
+
+UPDATE teachers
+SET created_at = '1970-01-01 00:00:01';
